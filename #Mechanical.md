@@ -1,4 +1,4 @@
-# Design Considerations:
+## Design Considerations:
 
 The design ethic of the Plus Laser was to do it as cheaply and efficiently as possible.
 
